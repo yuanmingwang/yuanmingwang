@@ -33,12 +33,12 @@ MISSION      Build fun stuff
     <td width="50%" align="center" valign="top">
       <img src="./assets/education/uvic.png" width="120" alt="University of Victoria emblem" /><br />
       <strong>University of Victoria</strong><br />
-      <sub>Master of Engineering · Applied Data Science<br />2025–2026</sub>
+      <sub>Master of Engineering · Data Science<br /></sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/education/columbia.png" width="120" alt="Columbia University emblem" /><br />
       <strong>Columbia University</strong><br />
-      <sub>Bachelor of Science · Computer Science<br />2019–2021</sub>
+      <sub>Bachelor of Science · Computer Science<br /></sub>
     </td>
   </tr>
 </table>

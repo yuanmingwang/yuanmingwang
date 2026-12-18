@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,48:8b0000,100:ff1744&height=220&section=header&text=Yuanming%20Wang&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%E2%80%A2%20Games%20%E2%80%A2%20Graphics%20%E2%80%A2%20Data%20%26%20ML&descAlignY=59&descSize=18" alt="Yuanming Wang — Software, Games, Graphics, Data and ML" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,48:8b0000,100:ff1744&height=220&section=header&text=Yuanming%20Wang&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20-%20Games%20-%20Graphics%20-%20Data%20and%20ML&descAlignY=59&descSize=18" alt="Yuanming Wang — Software, Games, Graphics, Data and ML" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FF1744&center=true&vCenter=true&multiline=false&repeat=true&width=820&height=45&lines=Building+interactive+systems+and+intelligent+software;From+real-time+graphics+to+machine+learning;Welcome+to+my+GitHub+profile" alt="Animated introduction" />
 
@@ -115,7 +115,7 @@ MISSION      Build fun stuff
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuanmingwang&show_icons=true&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=ff1744&text_color=ffffff&icon_color=ff1744" alt="Yuanming's GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuanmingwang&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=ff1744&text_color=ffffff" alt="Yuanming's most used languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yuanmingwang&bg_color=0d1117&color=ffffff&line=ff1744&point=ffffff&area=true&area_color=8b0000&hide_border=true&custom_title=Contribution%20Activity" alt="Yuanming's GitHub contribution activity" />
+<img width="70%" src="https://streak-stats.demolab.com?user=yuanmingwang&theme=dark&hide_border=true&background=0D1117&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&dates=9CA3AF" alt="Yuanming's GitHub contribution streak" />
 
 <sub>Statistics are generated from public GitHub activity and may not include private or organization-owned work.</sub>
 

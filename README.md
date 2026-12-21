@@ -46,7 +46,7 @@ MISSION      Build fun stuff
 - I build **gameplay systems, interactive UI, and real-time 3D visualizations** with C++, C#, Unreal Engine, and Unity.
 - I develop **machine-learning and data-engineering pipelines** with Python, PyTorch, scikit-learn, and Spark.
 - My professional work includes **PUBG Mobile's Home System at Tencent**, autonomous-driving visualization at **AutoX**, and data-driven gameplay systems at **LightPaw Networks**.
-- My current playground is a [Persona 5–inspired portfolio](https://yuanmingwang.github.io/yuanming-persona5-portfolio/) featuring browser-based games, trained AI agents, and live AI-vision overlays.
+<!-- - My current playground is a [Persona 5–inspired portfolio](https://yuanmingwang.github.io/yuanming-persona5-portfolio/) featuring browser-based games, trained AI agents, and live AI-vision overlays. -->
 
 ## Tech inventory
 
